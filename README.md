@@ -71,6 +71,4 @@ streamlit run app_streamlit.py
 - Make sure to keep your API keys secure and do not commit them to the repository.
 - Output files like Excel and JSON combined files are excluded from version control via `.gitignore`.
 
-## License
 
-Specify license information here if applicable.
