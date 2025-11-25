@@ -1,3 +1,17 @@
+"""
+linkedin_batch_parse_and_save.py
+---------------------------------
+Offline script to parse saved LinkedIn post HTML files from `html_pages` folder.
+
+- Parses each HTML file to extract LinkedIn post data using BeautifulSoup.
+- Saves individual parsed JSON files to `parsed_jsons` folder.
+- Updates or creates a master Excel file (`linkedin_posts_master.xlsx`) aggregating all parsed posts.
+- Creates a combined JSON file (`all_posts_combined.json`) of all parsed posts.
+- Useful for batch processing pre-saved LinkedIn posts without live fetching.
+- Depends on parse_linkedin_html function from parse_linkedin_post.py.
+- Keeps output files ignored in .gitignore.
+"""
+
 import os
 import json
 import re

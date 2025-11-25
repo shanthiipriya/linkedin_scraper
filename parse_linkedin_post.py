@@ -1,4 +1,15 @@
 # parse_linkedin_post.py
+"""
+parse_linkedin_post.py
+----------------------
+Contains parsing logic to extract structured data from LinkedIn post HTML.
+
+- Provides parse_linkedin_html(html, source_filename) function used by scraping and batch parsing scripts.
+- Extracts metadata such as author, title, content, likes, comments, dates, images from LinkedIn post HTML using BeautifulSoup.
+- Enables transforming raw LinkedIn post HTML into structured JSON/dict format for analysis.
+- Used by app_streamlit.py, linkedin_batch_parse_and_save.py, and run_pipeline.py.
+"""
+
 from bs4 import BeautifulSoup
 import json
 import re

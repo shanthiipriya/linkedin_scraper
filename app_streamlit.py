@@ -1,4 +1,18 @@
 # app_streamlit.py (UPDATED)
+"""
+app_streamlit.py
+----------------
+Main Streamlit application for interactive scraping, parsing, and filtering LinkedIn posts using SerpAPI and ScrapingBee APIs.
+
+- Launches a Streamlit UI to input queries, API keys, company filters, and date ranges.
+- Queries LinkedIn posts via SerpAPI and fetches HTML using ScrapingBee or local scrapper function.
+- Parses fetched LinkedIn post HTML to extract metadata like author, likes, comments, and content.
+- Outputs results as interactive tables, downloadable JSON and Excel files.
+- Depends on local modules: scraper.py for HTML fetching, parse_linkedin_post.py for HTML parsing.
+
+Temporary output files (e.g., combined JSON, Excel) are ignored in .gitignore.
+"""
+
 import os
 import time
 import json
@@ -12,7 +26,7 @@ import requests
 
 # Try to import your existing modules (preferred)
 try:
-    from scrapper import fetch_html
+    from scraper import fetch_html
 except Exception:
     fetch_html = None
 
